@@ -17,3 +17,10 @@ google-signin-auth/
 ├── requirements.txt
 ├── geeks_site/ # django project
 └── projectapp/ # django app with auth views
+
+
+IMP:-
+
+Set env vars in .env or your system:
+GOOGLE_CLIENT_ID=your_client_id
+GOOGLE_CLIENT_SECRET=your_client_secret
